@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.39.4](https://github.com/nimbus-agent/nimbus-mcp-servers/compare/connectors-v0.39.3...connectors-v0.39.4) (2026-12-28)
+
+
+### Bug Fixes
+
+* start command-line tools inside the gateway's sandbox on every Windows version ([#229](https://github.com/nimbus-agent/nimbus-mcp-servers/issues/229)) ([54beaf9](https://github.com/nimbus-agent/nimbus-mcp-servers/commit/54beaf9fd8f9bc064c067f115805da2f142be1c2))
+
 ## [0.39.3](https://github.com/nimbus-agent/nimbus-mcp-servers/compare/connectors-v0.39.2...connectors-v0.39.3) (2026-12-28)
 
 
