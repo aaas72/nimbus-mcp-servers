@@ -42,12 +42,6 @@ export const noteBodySchema = z.string().min(1).max(65_000);
 export const issuePath = (p: { projectPath: string; issueIid: number }): string =>
   `/projects/${encodeURIComponent(p.projectPath)}/issues/${String(p.issueIid)}`;
 
-export const jsonBody = (method: "POST" | "PUT", body: unknown): RequestInit => ({
-  method,
-  headers: { "Content-Type": "application/json" },
-  body: JSON.stringify(body),
-});
-
 /**
  * A branch or ref name placed in a URL and sent to GitLab: the same rule as GitHub's
  * (`isSafeGitRef`, ASCII only, so no format, control or surrogate character can pass).
